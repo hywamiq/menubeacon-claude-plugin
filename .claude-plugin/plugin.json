@@ -1,0 +1,18 @@
+{
+  "name": "menubeacon",
+  "displayName": "MenuBeacon",
+  "version": "1.0.0",
+  "description": "Ask about your restaurant's menus, orders, sales and tables in MenuBeacon, and propose menu changes that you approve in MenuBeacon.",
+  "author": {
+    "name": "Webteqno LTD",
+    "email": "support@menubeacon.com",
+    "url": "https://menubeacon.com"
+  },
+  "homepage": "https://menubeacon.com",
+  "license": "MIT",
+  "keywords": ["restaurant", "menu", "orders", "sales", "qr menu"],
+  "icon": "./assets/icon.png",
+  "supportUrl": "https://menubeacon.com/support",
+  "privacyPolicyUrl": "https://menubeacon.com/privacy",
+  "termsOfServiceUrl": "https://menubeacon.com/terms"
+}

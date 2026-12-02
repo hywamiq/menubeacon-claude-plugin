@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "menubeacon": {
+      "type": "http",
+      "url": "https://mcp.menubeacon.com/mcp"
+    }
+  }
+}
