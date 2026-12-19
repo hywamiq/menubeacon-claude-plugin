@@ -10,7 +10,9 @@ MenuBeacon is a QR menu, ordering and payments service for restaurants. This plu
 
 - Reads your restaurant's profile and setup checklist.
 - Reads your menus, categories, items and prices.
-- Reads the orders of a day, and sales and best sellers for a date range.
+- Reads the orders of a day or one order, and sales and best sellers for a date range.
+- Reads busy hours, kitchen wait times, orders per table, the order forecast for the next seven days, and guests' thumbs up and down per dish.
+- Reads item options, the menu schedule, pickup and delivery settings, and how much of your plan is used.
 - Reads your tables and explains how table QR codes are managed.
 - Proposes menu changes: a new menu, a category, an item, a change to an item, sold out or available, or several price changes at once.
 
@@ -20,8 +22,8 @@ The plugin does not take orders, take payments, issue refunds or delete anything
 
 ## What is in the plugin
 
-- A connector to the MenuBeacon server at mcp.menubeacon.com, with 18 tools: 12 that only read, and 6 that create a proposal for you to approve.
-- Two skills. One reviews a day's orders. One changes menu prices safely.
+- A connector to the MenuBeacon server at mcp.menubeacon.com, with 27 tools: 21 that only read, and 6 that create a proposal for you to approve.
+- Seven skills: morning check, review orders, weekly review, finish setup, mark sold out, add menu items and change menu prices.
 
 The plugin holds no code, only settings and written instructions for Claude.
 
@@ -43,7 +45,7 @@ Each connection covers one restaurant. You can disconnect at any time in MenuBea
 
 ## Data
 
-The plugin sends your requests to the MenuBeacon server at mcp.menubeacon.com, and you sign in at app.menubeacon.com. Nothing is sent anywhere else. The tools return data about the restaurant you chose: its profile and tax settings, menus and prices, orders (status, payment status, type, table, total), sales figures and tables. They never return guest names, guest phone numbers, guest emails, payment methods or card details. Anthropic sees what you type and what the tools return to the conversation, under its own privacy policy.
+The plugin sends your requests to the MenuBeacon server at mcp.menubeacon.com, and you sign in at app.menubeacon.com. Nothing is sent anywhere else. The tools return data about the restaurant you chose: its profile and tax settings, plan usage, menus, prices and item options, the menu schedule, pickup and delivery settings, orders (status, payment status, type, table, totals, and the items on an order with the options chosen), sales figures, order timing and kitchen wait, the order forecast, guests' thumbs up and down per dish, and tables. They never return guest names, guest phone numbers, guest emails, guest notes, payment methods or card details. Anthropic sees what you type and what the tools return to the conversation, under its own privacy policy.
 
 ## Privacy policy
 
